@@ -2,7 +2,7 @@ The state of terrestrial and space communication at the close of 2026
 
 As the year draws to a close I was glad to attend the final ITU space connect episode focused on space sustainability and security. The discussion built upon summits organized earlier this year in Riyadh and in Brasilia which explored space sustainability from a global perspective.
 
-Although I was unable to attend the events in Saudi Arabia and Brazil I was a part of a discussion organised by the Cellular Association of India in New Delhi on shaping the next generation of connectivity. 
+Although I was unable to attend the events in Saudi Arabia and Brazil I was a part of a discussion organised by the Cellular Operator Association of India in New Delhi on shaping the next generation of connectivity. 
 
 All of these events focussed on communication infrastructure but they approached it from different perspectives. The space and sustainability forum was naturally focused on space based communication infrastructure — satellites, space data centers. Whereas COAI focused on terrestrial infrastructure advancing the 'g' networks beyond 5g.
 
@@ -50,7 +50,7 @@ Its one practical use in telecommunications has been captured by terrestrial tel
 
 Earlier in 2025 at the Nikkei space summit the speakers lamented about the difficulty of finding talent in the space sector. One of the reasons is the inability of space to realise its potential in affecting industrial transformation and instead stubbornly focus on telecommunications as the sole driver of revenue. 
 
-An issue that I had already raised in the space policy conference in New Delhi and commented further in my notes on eu space strategy,us deep space excellence and the vision of universal.space access. What space needs today is application of space technology to solve the most pressing issues in the energy and materials sector. 
+An issue that I had already raised in the space policy conference in New Delhi and commented further in my notes on eu space strategy,us deep space excellence and the vision of universal space access. What space needs today is application of space technology to solve the most pressing issues in the energy and materials sector. 
 
 The space represents excellence in mechanical,electrical and electronic engineering. It represents excellence in thermodynamics and fluid mechanics. Application of this skill in civilian technology is urgently required. 
 
